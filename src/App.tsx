@@ -4,6 +4,7 @@ import { CoreConceptBanner } from './components/CoreConceptBanner';
 import { TableOfContents } from './components/TableOfContents';
 import { ChapterSections } from './components/ChapterSections';
 import { Footer } from './components/Footer';
+import { SummaryField, FaqAuthor } from './components/UpgradeSections';
 
 export default function App() {
   const [activeSection, setActiveSection] = useState<string>('sec-01');
@@ -52,12 +53,14 @@ export default function App() {
 
         {/* Core Philosophy Banner */}
         <CoreConceptBanner />
+        <SummaryField />
 
         {/* Quick Chapter Navigation Index */}
         <TableOfContents activeSection={activeSection} />
 
         {/* The 9 Comprehensive Chapter Sections with 9 Native SVGs */}
         <ChapterSections />
+        <FaqAuthor />
       </main>
 
       {/* Standard Fixed Footer */}

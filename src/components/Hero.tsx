@@ -34,7 +34,7 @@ export const Hero: React.FC = () => {
           id="main-heading"
           className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-4 leading-tight"
         >
-          登山氣象判讀
+          登山氣象判讀｜天氣預報解讀與撤退判斷
         </h1>
 
         {/* Subtitle */}

@@ -47,7 +47,7 @@ import {
 
 export const ChapterSections: React.FC = () => {
   return (
-    <div className="space-y-16 max-w-5xl mx-auto px-4 sm:px-6 py-12">
+    <div className="space-y-16 max-w-5xl mx-auto px-4 sm:px-6 py-6">
       {/* ======================================================== */}
       {/* SECTION 01 */}
       {/* ======================================================== */}
@@ -98,7 +98,7 @@ export const ChapterSections: React.FC = () => {
             氣象判讀的核心價值：不是算命，而是管理風險
           </h3>
           <p>
-            許多初學者常有一種誤解，以為學習氣象判讀是為了「準確預測每小時的晴雨」。然而大氣科學在複雜高山地形中本就具有混沌性，**氣象判讀的核心不是預測，而是判斷**。
+            許多初學者常有一種誤解，以為學習氣象判讀是為了「準確預測每小時的晴雨」。然而大氣科學在複雜高山地形中本就具有混沌性，<strong>氣象判讀的核心不是預測，而是判斷</strong>。
           </p>
           <div className="p-4 rounded-xl bg-emerald-950/40 border-l-4 border-emerald-500 text-emerald-200 my-4 text-sm font-medium">
             <span className="font-bold text-emerald-300">AMNA 教育理念：</span>「預報是資訊，現場是證據，判斷才是能力。」優秀的登山者從不賭天氣，而是依據手中的資訊與眼前的證據，替自己與隊友保留充足的時間與撤退餘裕。
