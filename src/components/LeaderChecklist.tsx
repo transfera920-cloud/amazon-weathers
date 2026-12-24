@@ -91,7 +91,7 @@ export const LeaderChecklist: React.FC = () => {
               實務工具
             </span>
             <h3 className="text-base font-bold text-stone-100">
-              領隊氣象判讀實務檢核表 (Leader Weather Checklist)
+              領隊天氣判讀實務檢核表 (Leader Weather Checklist)
             </h3>
           </div>
           <p className="text-xs text-stone-400 mt-1">
@@ -228,7 +228,7 @@ export const LeaderChecklist: React.FC = () => {
       {completedCount === totalCount ? (
         <div className="mt-5 p-3.5 rounded-xl bg-emerald-950/70 border border-emerald-800/80 text-emerald-200 flex items-center space-x-2 text-xs font-bold">
           <CheckCircle className="w-4 h-4 text-emerald-400 flex-shrink-0" aria-hidden="true" />
-          <span>恭喜！您已完成全套領隊氣象判讀核對程序，請隨時依現場實測動態保持警戒！</span>
+          <span>恭喜！您已完成全套領隊天氣判讀核對程序，請隨時依現場實測動態保持警戒！</span>
         </div>
       ) : (
         <div className="mt-5 p-3 rounded-xl bg-slate-950 border border-slate-800 text-stone-400 text-xs flex items-center space-x-2">

@@ -12,7 +12,7 @@ export const ImportanceDiagram: React.FC = () => {
         >
           <title>圖解 01：山岳天氣重要性</title>
           <desc>
-            展示山區微氣候高變異特性，以及氣象判讀如何串聯客觀資料、現場觀察、風險評估與安全決策。
+            展示山區微氣候高變異特性，以及天氣判讀如何串聯客觀資料、現場觀察、風險評估與安全決策。
           </desc>
 
           <defs>
@@ -83,7 +83,7 @@ export const ImportanceDiagram: React.FC = () => {
           <g transform="translate(295, 90)">
             <rect width="220" height="230" rx="10" fill="#062e24" stroke="#059669" strokeWidth="1.5" />
             <rect width="220" height="38" rx="8" fill="#047857" />
-            <text x="15" y="25" fill="#ffffff" fontSize="14" fontWeight="700">登山者的氣象判讀核心</text>
+            <text x="15" y="25" fill="#ffffff" fontSize="14" fontWeight="700">登山者的天氣判讀核心</text>
 
             <g transform="translate(15, 55)">
               <rect x="0" y="0" width="190" height="34" rx="6" fill="#0f172a" stroke="#065f46" />
@@ -147,16 +147,16 @@ export const ImportanceDiagram: React.FC = () => {
           <g transform="translate(40, 340)">
             <rect width="720" height="56" rx="8" fill="#1e293b" stroke="#334155" />
             <text x="20" y="26" fill="#f8fafc" fontSize="13" fontWeight="700">
-              氣象判讀核心思維：
+              天氣判讀核心思維：
             </text>
             <text x="20" y="45" fill="#cbd5e1" fontSize="12">
-              氣象判讀不是算命預測，而是在資訊不完備的高山環境中，為隊伍保留隨時全身而退的彈性與時間餘裕。
+              天氣判讀不是算命預測，而是在資訊不完備的高山環境中，為隊伍保留隨時全身而退的彈性與時間餘裕。
             </text>
           </g>
         </svg>
       </div>
       <figcaption className="mt-3 text-center text-xs text-stone-400 font-medium">
-        圖 4-1：山岳氣象重要性架構 —— 連結客觀大氣環境與登山安全行動決策
+        圖 4-1：山岳天氣重要性架構 —— 連結客觀大氣環境與登山安全行動決策
       </figcaption>
     </figure>
   );

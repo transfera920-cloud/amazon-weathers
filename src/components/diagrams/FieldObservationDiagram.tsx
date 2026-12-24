@@ -12,7 +12,7 @@ export const FieldObservationDiagram: React.FC = () => {
         >
           <title>圖解 05：現場天氣觀察</title>
           <desc>
-            建立五感與儀表結合的現場氣象線索解讀系統：包含雲狀垂直發展、風向突變、手錶氣壓計趨勢與環境能見度。
+            建立五感與儀表結合的現場天氣線索解讀系統：包含雲狀垂直發展、風向突變、手錶氣壓計趨勢與環境能見度。
           </desc>
 
           {/* Background */}
@@ -111,7 +111,7 @@ export const FieldObservationDiagram: React.FC = () => {
         </svg>
       </div>
       <figcaption className="mt-3 text-center text-xs text-stone-400 font-medium">
-        圖 4-5：現場四大氣象指標觀察與風險交叉驗證
+        圖 4-5：現場四大天氣指標觀察與風險交叉驗證
       </figcaption>
     </figure>
   );

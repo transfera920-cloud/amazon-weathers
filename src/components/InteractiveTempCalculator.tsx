@@ -165,7 +165,7 @@ export const InteractiveTempCalculator: React.FC = () => {
       <div className="flex items-start space-x-2 text-xs text-amber-300 bg-amber-950/40 p-3 rounded-lg border border-amber-800/60">
         <AlertCircle className="w-4 h-4 text-amber-400 flex-shrink-0 mt-0.5" aria-hidden="true" />
         <div>
-          <span className="font-bold text-amber-200">概念示意，實際氣溫依當日氣象條件變化。</span>
+          <span className="font-bold text-amber-200">概念示意，實際氣溫依當日天氣條件變化。</span>
           <span className="text-amber-300/90 ml-1">
             真實高山大氣受水氣飽和度（乾絕熱 vs 濕絕熱遞減率）、逆溫層阻隔與日照直射顯著影響，出發前請以中央氣象署各山頭實測數值為準。
           </span>

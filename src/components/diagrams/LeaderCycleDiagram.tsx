@@ -8,9 +8,9 @@ export const LeaderCycleDiagram: React.FC = () => {
           viewBox="0 0 800 520"
           className="w-full h-auto max-w-full block select-none"
           role="img"
-          aria-label="教學圖解 09：領隊氣象判讀雙軌動態決策循環模型"
+          aria-label="教學圖解 09：領隊天氣判讀雙軌動態決策循環模型"
         >
-          <title>圖解 09：領隊氣象判讀循環</title>
+          <title>圖解 09：領隊天氣判讀循環</title>
           <desc>
             展示出發前五階段風險收斂（資料、趨勢、路線、隊伍、決策）以及行程中五步驟現地動態閉環（現場、比對、重估、調策、循環）。
           </desc>
@@ -46,7 +46,7 @@ export const LeaderCycleDiagram: React.FC = () => {
           {/* Header */}
           <rect x="24" y="16" width="752" height="46" rx="8" fill="#020617" stroke="#1e293b" strokeWidth="1" />
           <text x="44" y="44" fill="#f8fafc" fontSize="15" fontWeight="700">
-            圖解 09｜領隊氣象判讀雙軌循環 · 出發前風險收斂 × 行程中動態反饋
+            圖解 09｜領隊天氣判讀雙軌循環 · 出發前風險收斂 × 行程中動態反饋
           </text>
 
           {/* Left Column: 出發前評估流程 */}
@@ -60,7 +60,7 @@ export const LeaderCycleDiagram: React.FC = () => {
             {/* Step 1 */}
             <g transform="translate(18, 52)">
               <rect width="309" height="46" rx="6" fill="#062e24" stroke="#059669" />
-              <text x="14" y="20" fill="#6ee7b7" fontSize="12" fontWeight="700">1. 氣象資料蒐集</text>
+              <text x="14" y="20" fill="#6ee7b7" fontSize="12" fontWeight="700">1. 天氣資料蒐集</text>
               <text x="14" y="36" fill="#a7f3d0" fontSize="11">CWA地面圖、Windy風場、ECMWF/GFS模式</text>
             </g>
             <line x1="172" y1="98" x2="172" y2="110" stroke="#14b8a6" strokeWidth="2" markerEnd="url(#cycleArrowTeal)" />
@@ -155,7 +155,7 @@ export const LeaderCycleDiagram: React.FC = () => {
         </svg>
       </div>
       <figcaption className="mt-3 text-center text-xs text-stone-400 font-medium">
-        圖 4-9：領隊氣象判讀雙軌循環決策模型（行前評估與現地動態回饋閉環）
+        圖 4-9：領隊天氣判讀雙軌循環決策模型（行前評估與現地動態回饋閉環）
       </figcaption>
     </figure>
   );

@@ -12,7 +12,7 @@ export const DecisionMatrixDiagram: React.FC = () => {
         >
           <title>圖解 07：天氣 → 行程決策</title>
           <desc>
-            展示氣象判讀如何導向具體的安全管理決策：出發、調整、撤退、取消，並貫徹安全撤退也是成功登山的核心理念。
+            展示天氣判讀如何導向具體的安全管理決策：出發、調整、撤退、取消，並貫徹安全撤退也是成功登山的核心理念。
           </desc>
 
           {/* Background */}
@@ -99,7 +99,7 @@ export const DecisionMatrixDiagram: React.FC = () => {
         </svg>
       </div>
       <figcaption className="mt-3 text-center text-xs text-stone-400 font-medium">
-        圖 4-7：氣象風險導向之登山決策四象限模型
+        圖 4-7：天氣風險導向之登山決策四象限模型
       </figcaption>
     </figure>
   );

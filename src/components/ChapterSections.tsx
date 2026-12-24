@@ -58,11 +58,11 @@ export const ChapterSections: React.FC = () => {
           <span>登山安全基石</span>
         </div>
         <h2 id="heading-sec-01" className="text-2xl sm:text-3xl font-extrabold text-stone-100 tracking-tight mb-4">
-          01 為什麼登山需要氣象判讀
+          01 為什麼登山需要天氣判讀
         </h2>
         <div className="prose prose-invert max-w-none text-stone-300 leading-relaxed space-y-4 text-base">
           <p>
-            在平地生活中，天氣預報往往只決定我們出門是否攜帶雨傘；但在高山環境中，氣象條件直接關係到人體的生理極限與隊伍的生存界線。台灣高山海拔劇升至 3,000 公尺以上，中央山脈如同大氣巨牆，阻擋來自海洋與季風的水氣，造就了極端複雜且劇烈變化的微氣候（Microclimate）。
+            在平地生活中，天氣預報往往只決定我們出門是否攜帶雨傘；但在高山環境中，天氣條件直接關係到人體的生理極限與隊伍的生存界線。台灣高山海拔劇升至 3,000 公尺以上，中央山脈如同大氣巨牆，阻擋來自海洋與季風的水氣，造就了極端複雜且劇烈變化的微氣候（Microclimate）。
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 my-6 not-prose">
             <div className="p-4 rounded-xl bg-slate-900/80 border border-slate-800 shadow-xs">
@@ -95,10 +95,10 @@ export const ChapterSections: React.FC = () => {
           </div>
 
           <h3 className="text-lg font-bold text-stone-100 mt-6 mb-2">
-            氣象判讀的核心價值：不是算命，而是管理風險
+            天氣判讀的核心價值：不是算命，而是管理風險
           </h3>
           <p>
-            許多初學者常有一種誤解，以為學習氣象判讀是為了「準確預測每小時的晴雨」。然而大氣科學在複雜高山地形中本就具有混沌性，<strong>氣象判讀的核心不是預測，而是判斷</strong>。
+            許多初學者常有一種誤解，以為學習天氣判讀是為了「準確預測每小時的晴雨」。然而大氣科學在複雜高山地形中本就具有混沌性，<strong>天氣判讀的核心不是預測，而是判斷</strong>。
           </p>
           <div className="p-4 rounded-xl bg-emerald-950/40 border-l-4 border-emerald-500 text-emerald-200 my-4 text-sm font-medium">
             <span className="font-bold text-emerald-300">AMNA 教育理念：</span>「預報是資訊，現場是證據，判斷才是能力。」優秀的登山者從不賭天氣，而是依據手中的資訊與眼前的證據，替自己與隊友保留充足的時間與撤退餘裕。
@@ -119,11 +119,11 @@ export const ChapterSections: React.FC = () => {
           <span>物理機制</span>
         </div>
         <h2 id="heading-sec-02" className="text-2xl sm:text-3xl font-extrabold text-stone-100 tracking-tight mb-4">
-          02 認識山岳氣象特性
+          02 認識山岳天氣特性
         </h2>
         <div className="prose prose-invert max-w-none text-stone-300 leading-relaxed space-y-4 text-base">
           <p>
-            走入山林前，必須先理解山岳大氣運作的基本物理法則。山岳氣象是由三大變數交織而成的動態系統：<strong>高度（Altitude）</strong>、<strong>時間（Time）</strong> 與 <strong>地形（Topography）</strong>。
+            走入山林前，必須先理解山岳大氣運作的基本物理法則。山岳天氣是由三大變數交織而成的動態系統：<strong>高度（Altitude）</strong>、<strong>時間（Time）</strong> 與 <strong>地形（Topography）</strong>。
           </p>
 
           <h3 className="text-lg font-bold text-stone-100 mt-6 mb-2">
@@ -136,7 +136,7 @@ export const ChapterSections: React.FC = () => {
             平均環境垂直遞減率：約 6.5°C / 1000m（每上升 1000 公尺氣溫約下降 6.5°C）
           </div>
           <p className="text-sm text-stone-400">
-            <strong>重要概念澄清：</strong>「實際氣溫變化會受到當日氣象條件影響，並非固定值。」當空氣極為乾燥時，乾絕熱遞減率可接近 9.8°C/km；而水氣飽和凝結釋放潛熱時，濕絕熱遞減率可能僅約 5°C/km。此外，夜間谷地若發生輻射冷卻，更可能出現「逆溫現象」（山頂比山谷溫暖）。
+            <strong>重要概念澄清：</strong>「實際氣溫變化會受到當日天氣條件影響，並非固定值。」當空氣極為乾燥時，乾絕熱遞減率可接近 9.8°C/km；而水氣飽和凝結釋放潛熱時，濕絕熱遞減率可能僅約 5°C/km。此外，夜間谷地若發生輻射冷卻，更可能出現「逆溫現象」（山頂比山谷溫暖）。
           </p>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 my-4 not-prose">
@@ -162,7 +162,7 @@ export const ChapterSections: React.FC = () => {
             </div>
           </div>
           <p className="text-xs text-amber-300 font-semibold bg-amber-950/40 p-2.5 rounded border border-amber-800/60">
-            ※ 標示說明：上述數據為概念示意，實際氣溫依當日氣象條件變化。
+            ※ 標示說明：上述數據為概念示意，實際氣溫依當日天氣條件變化。
           </p>
         </div>
 
@@ -184,18 +184,18 @@ export const ChapterSections: React.FC = () => {
           <span>情資蒐集</span>
         </div>
         <h2 id="heading-sec-03" className="text-2xl sm:text-3xl font-extrabold text-stone-100 tracking-tight mb-4">
-          03 登山前如何取得氣象資訊
+          03 登山前如何取得天氣資訊
         </h2>
         <div className="prose prose-invert max-w-none text-stone-300 leading-relaxed space-y-4 text-base">
           <p>
-            合格的登山者在踏出家門之前，就已經透過多維度的氣象資料建立好大局觀。然而許多山友常犯的錯誤，是只看單一手機 App 的簡易圖示（如「週六：晴」）。
+            合格的登山者在踏出家門之前，就已經透過多維度的天氣資料建立好大局觀。然而許多山友常犯的錯誤，是只看單一手機 App 的簡易圖示（如「週六：晴」）。
           </p>
           <div className="p-4 rounded-xl bg-sky-950/40 border-l-4 border-sky-500 text-sky-200 my-4 text-sm font-medium">
             <span className="font-bold text-sky-300">情報金律：</span>「不同資料回答不同問題；交叉比對 ＞ 單一資訊。」
           </div>
 
           <h3 className="text-lg font-bold text-stone-100 mt-6 mb-2">
-            掌握五大氣象資訊的解答維度
+            掌握五大天氣資訊的解答維度
           </h3>
           <div className="space-y-3 not-prose my-4">
             <div className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
@@ -220,7 +220,7 @@ export const ChapterSections: React.FC = () => {
 
             <div className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <div>
-                <span className="font-bold text-stone-100 text-sm">3. 氣象衛星雲圖 (Visible / IR / Water Vapor)</span>
+                <span className="font-bold text-stone-100 text-sm">3. 天氣衛星雲圖 (Visible / IR / Water Vapor)</span>
                 <p className="text-xs text-stone-400 mt-0.5">回答：雲系目前真實覆蓋邊界、高空卷雲推移與大氣水氣傳輸路徑。</p>
               </div>
               <span className="text-xs px-2.5 py-1 bg-amber-950/80 text-amber-300 border border-amber-800/50 rounded font-mono self-start sm:self-auto flex-shrink-0">
@@ -264,11 +264,11 @@ export const ChapterSections: React.FC = () => {
           <span>實地觀測</span>
         </div>
         <h2 id="heading-sec-04" className="text-2xl sm:text-3xl font-extrabold text-stone-100 tracking-tight mb-4">
-          04 基礎氣象判讀能力
+          04 基礎天氣判讀能力
         </h2>
         <div className="prose prose-invert max-w-none text-stone-300 leading-relaxed space-y-4 text-base">
           <p>
-            進入沒有行動網路覆蓋的深山之後，登山者最可靠的氣象雷達，就是「自己的眼睛、身體感知與手錶氣壓計」。
+            進入沒有行動網路覆蓋的深山之後，登山者最可靠的天氣雷達，就是「自己的眼睛、身體感知與手錶氣壓計」。
           </p>
 
           <h3 className="text-lg font-bold text-stone-100 mt-6 mb-2">
@@ -386,11 +386,11 @@ export const ChapterSections: React.FC = () => {
         </h2>
         <div className="prose prose-invert max-w-none text-stone-300 leading-relaxed space-y-4 text-base">
           <p>
-            氣象判讀的最終目的，只有一個：<strong>做出正確且安全的行動決策</strong>。
+            天氣判讀的最終目的，只有一個：<strong>做出正確且安全的行動決策</strong>。
           </p>
           <div className="p-4 rounded-xl bg-emerald-950/80 border border-emerald-800/60 text-white font-medium my-4 text-sm leading-relaxed">
             <span className="font-bold text-emerald-300">「不是預測，而是提前做決策。」</span><br />
-            氣象預報永遠包含不確定性，優秀的隊伍會在出發前就針對不同天氣劇本擬定好四大行動預案：<strong>出發（Go）</strong>、<strong>調整（Adjust）</strong>、<strong>撤退（Turn Around）</strong>、<strong>取消（Cancel）</strong>。
+            天氣預報永遠包含不確定性，優秀的隊伍會在出發前就針對不同天氣劇本擬定好四大行動預案：<strong>出發（Go）</strong>、<strong>調整（Adjust）</strong>、<strong>撤退（Turn Around）</strong>、<strong>取消（Cancel）</strong>。
           </div>
 
           <h3 className="text-lg font-bold text-stone-100 mt-6 mb-2">
@@ -418,7 +418,7 @@ export const ChapterSections: React.FC = () => {
           <span>破除迷思</span>
         </div>
         <h2 id="heading-sec-07" className="text-2xl sm:text-3xl font-extrabold text-stone-100 tracking-tight mb-4">
-          07 常見氣象判讀錯誤
+          07 常見天氣判讀錯誤
         </h2>
         <div className="prose prose-invert max-w-none text-stone-300 leading-relaxed space-y-4 text-base">
           <p>
@@ -472,7 +472,7 @@ export const ChapterSections: React.FC = () => {
           <span>裝備與平台</span>
         </div>
         <h2 id="heading-sec-08" className="text-2xl sm:text-3xl font-extrabold text-stone-100 tracking-tight mb-4">
-          08 登山氣象工具介紹
+          08 登山天氣工具介紹
         </h2>
         <div className="prose prose-invert max-w-none text-stone-300 leading-relaxed space-y-4 text-base">
           <p>
@@ -496,7 +496,7 @@ export const ChapterSections: React.FC = () => {
             <div className="p-4 rounded-xl bg-slate-900/80 border border-slate-800">
               <div className="flex items-center space-x-2 text-sky-400 font-bold text-sm mb-2">
                 <Wind className="w-4 h-4" aria-hidden="true" />
-                <span>Windy 視覺化氣象平台</span>
+                <span>Windy 視覺化天氣平台</span>
               </div>
               <p className="text-xs text-stone-400 leading-relaxed mb-3">
                 優勢：可即時切換歐洲中期預報中心（ECMWF）、美國全球預報（GFS）、德國氣象局（ICON）等多種數值模式；能切換不同大氣高度（地面、850hPa、700hPa）查看風場與湧浪。
@@ -545,11 +545,11 @@ export const ChapterSections: React.FC = () => {
           <span>本章核心精華</span>
         </div>
         <h2 id="heading-sec-09" className="text-2xl sm:text-3xl font-extrabold text-stone-100 tracking-tight mb-4">
-          09 領隊氣象判讀流程
+          09 領隊天氣判讀流程
         </h2>
         <div className="prose prose-invert max-w-none text-stone-300 leading-relaxed space-y-4 text-base">
           <p className="text-lg font-medium text-stone-200">
-            第九章是整篇教材最核心的實務篇章。任何氣象理論，最終都必須轉化為領隊在行前與現場的具體作業程序。
+            第九章是整篇教材最核心的實務篇章。任何天氣理論，最終都必須轉化為領隊在行前與現場的具體作業程序。
           </p>
 
           <h3 className="text-lg font-bold text-stone-100 mt-6 mb-2">
@@ -561,7 +561,7 @@ export const ChapterSections: React.FC = () => {
           <div className="p-4 bg-slate-900/80 rounded-xl border border-slate-800 font-medium text-sm text-stone-300 my-2 space-y-1">
             <div className="flex items-center space-x-2">
               <span className="w-5 h-5 rounded-full bg-emerald-700 text-white flex items-center justify-center text-xs font-bold">1</span>
-              <span><strong>氣象資料蒐集</strong>：提早 5 天開始關注 CWA 與數值模型。</span>
+              <span><strong>天氣資料蒐集</strong>：提早 5 天開始關注 CWA 與數值模型。</span>
             </div>
             <div className="flex items-center space-x-2">
               <span className="w-5 h-5 rounded-full bg-emerald-700 text-white flex items-center justify-center text-xs font-bold">2</span>

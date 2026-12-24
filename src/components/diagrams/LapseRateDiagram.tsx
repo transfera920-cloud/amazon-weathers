@@ -94,7 +94,7 @@ export const LapseRateDiagram: React.FC = () => {
           <g transform="translate(36, 400)">
             <rect width="728" height="62" rx="8" fill="#450a0a" stroke="#991b1b" strokeWidth="1.5" />
             <text x="20" y="24" fill="#fca5a5" fontSize="13" fontWeight="700">
-              ※ 重要科學備註：概念示意，實際氣溫依當日氣象條件變化。
+              ※ 重要科學備註：概念示意，實際氣溫依當日天氣條件變化。
             </text>
             <text x="20" y="44" fill="#fecaca" fontSize="12">
               實際氣溫變化受到當日大氣水氣含量、逆溫層（Inversion Layer）、冷空氣下沉及日照輻射強烈影響，並非恆定不變之線性常數。
@@ -103,7 +103,7 @@ export const LapseRateDiagram: React.FC = () => {
         </svg>
       </div>
       <figcaption className="mt-3 text-center text-xs text-stone-400 font-medium">
-        圖 4-3：高度垂直環境遞減率與氣溫對照模型（概念示意，實際氣溫依當日氣象條件變化）
+        圖 4-3：高度垂直環境遞減率與氣溫對照模型（概念示意，實際氣溫依當日天氣條件變化）
       </figcaption>
     </figure>
   );

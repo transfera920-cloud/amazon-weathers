@@ -13,11 +13,11 @@ export const CoreConceptBanner: React.FC = () => {
           {/* Top Heading */}
           <div className="flex items-center space-x-2 text-emerald-400 text-xs font-bold tracking-wider uppercase mb-2">
             <Shield className="w-4 h-4" aria-hidden="true" />
-            <span>AMNA 登山氣象核心信念</span>
+            <span>AMNA 登山天氣核心信念</span>
           </div>
 
           <div className="text-xl sm:text-2xl font-bold text-white mb-4 leading-snug">
-            「氣象判讀的核心不是預測，而是判斷。」
+            「天氣判讀的核心不是預測，而是判斷。」
           </div>
 
           <p className="text-stone-300 text-sm sm:text-base leading-relaxed mb-6 max-w-3xl">

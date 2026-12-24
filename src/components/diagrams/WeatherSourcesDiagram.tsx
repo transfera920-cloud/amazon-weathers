@@ -8,9 +8,9 @@ export const WeatherSourcesDiagram: React.FC = () => {
           viewBox="0 0 800 490"
           className="w-full h-auto max-w-full block select-none"
           role="img"
-          aria-label="教學圖解 04：五種登山氣象資訊來源與時間空間維度比對矩陣"
+          aria-label="教學圖解 04：五種登山天氣資訊來源與時間空間維度比對矩陣"
         >
-          <title>圖解 04：五種氣象資訊來源</title>
+          <title>圖解 04：五種天氣資訊來源</title>
           <desc>
             比較地面天氣圖、數值預報模型、衛星雲圖、雷達回波、即時測站之適用時間尺度與核心回答問題。
           </desc>
@@ -21,7 +21,7 @@ export const WeatherSourcesDiagram: React.FC = () => {
           {/* Header */}
           <rect x="24" y="20" width="752" height="46" rx="8" fill="#020617" stroke="#1e293b" strokeWidth="1" />
           <text x="44" y="48" fill="#f8fafc" fontSize="15" fontWeight="700">
-            圖解 04｜五種氣象資訊來源 · 「不同資料回答不同問題 · 交叉比對 ＞ 單一資訊」
+            圖解 04｜五種天氣資訊來源 · 「不同資料回答不同問題 · 交叉比對 ＞ 單一資訊」
           </text>
 
           {/* Source 1: Official Synoptic Chart */}
@@ -109,7 +109,7 @@ export const WeatherSourcesDiagram: React.FC = () => {
         </svg>
       </div>
       <figcaption className="mt-3 text-center text-xs text-stone-400 font-medium">
-        圖 4-4：五種登山氣象資訊來源定位與交叉比對矩陣
+        圖 4-4：五種登山天氣資訊來源定位與交叉比對矩陣
       </figcaption>
     </figure>
   );

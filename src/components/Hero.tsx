@@ -34,12 +34,12 @@ export const Hero: React.FC = () => {
           id="main-heading"
           className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-4 leading-tight"
         >
-          登山氣象判讀｜天氣預報解讀與撤退判斷
+          登山天氣判讀｜天氣預報解讀與撤退判斷
         </h1>
 
         {/* Subtitle */}
         <p className="text-lg sm:text-xl text-stone-300 max-w-3xl leading-relaxed mb-6">
-          理解山岳天氣變化，學習利用氣象資訊做出安全登山決策。
+          登山天氣怎麼看？理解山岳天氣變化，學習解讀登山天氣預報與 Windy，做出安全登山決策。
         </p>
 
         {/* Reading Meta Badges */}

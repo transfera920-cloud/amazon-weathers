@@ -8,7 +8,7 @@ export const CommonMistakesDiagram: React.FC = () => {
           viewBox="0 0 800 480"
           className="w-full h-auto max-w-full block select-none"
           role="img"
-          aria-label="教學圖解 08：五種常見登山氣象判讀認知迷思與正確防範觀念"
+          aria-label="教學圖解 08：五種常見登山天氣判讀認知迷思與正確防範觀念"
         >
           <title>圖解 08：常見判讀錯誤</title>
           <desc>
@@ -82,13 +82,13 @@ export const CommonMistakesDiagram: React.FC = () => {
           {/* Bottom Note */}
           <g transform="translate(36, 450)">
             <text x="364" y="16" fill="#2dd4bf" fontSize="12" fontWeight="700" textAnchor="middle">
-              氣象判讀核心：不作絕對性保證，而是依據多方情資做機率性風險管理
+              天氣判讀核心：不作絕對性保證，而是依據多方情資做機率性風險管理
             </text>
           </g>
         </svg>
       </div>
       <figcaption className="mt-3 text-center text-xs text-stone-400 font-medium">
-        圖 4-8：五大高山氣象判讀認知誤區與科學思維防範
+        圖 4-8：五大高山天氣判讀認知誤區與科學思維防範
       </figcaption>
     </figure>
   );

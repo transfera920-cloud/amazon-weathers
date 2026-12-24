@@ -26,14 +26,14 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
   }, []);
 
   const sections = [
-    { id: 'sec-01', num: '01', name: '氣象重要性' },
-    { id: 'sec-02', num: '02', name: '山岳氣象特性' },
-    { id: 'sec-03', num: '03', name: '取得氣象資訊' },
+    { id: 'sec-01', num: '01', name: '天氣重要性' },
+    { id: 'sec-02', num: '02', name: '山岳天氣特性' },
+    { id: 'sec-03', num: '03', name: '取得天氣資訊' },
     { id: 'sec-04', num: '04', name: '基礎判讀能力' },
     { id: 'sec-05', num: '05', name: '高山危險天氣' },
     { id: 'sec-06', num: '06', name: '行程安全決策' },
     { id: 'sec-07', num: '07', name: '常見判讀錯誤' },
-    { id: 'sec-08', num: '08', name: '登山氣象工具' },
+    { id: 'sec-08', num: '08', name: '登山天氣工具' },
     { id: 'sec-09', num: '09', name: '領隊判讀流程' },
   ];
 
@@ -65,7 +65,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
             <span className="bg-slate-900 text-emerald-400 font-semibold px-2 py-0.5 rounded border border-slate-800">
               第 04 章
             </span>
-            <span className="hidden md:inline font-medium text-stone-200">氣象判讀</span>
+            <span className="hidden md:inline font-medium text-stone-200">天氣判讀</span>
           </div>
         </div>
 
@@ -81,7 +81,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
             href="#sec-02"
             className="px-2.5 py-1 text-stone-300 hover:text-white hover:bg-slate-900 rounded transition-colors"
           >
-            02 氣象特性
+            02 天氣特性
           </a>
           <a
             href="#sec-05"
@@ -150,7 +150,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
           className="lg:hidden bg-[#0b1015] border-b border-slate-800 px-4 py-3 shadow-xl max-h-[80vh] overflow-y-auto"
         >
           <div className="text-xs font-semibold text-stone-400 uppercase tracking-wider mb-2">
-            第四章 氣象判讀 · 九大章節快速導覽
+            第四章 天氣判讀 · 九大章節快速導覽
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-1">
             {sections.map((sec) => (

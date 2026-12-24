@@ -8,7 +8,7 @@ export const AltitudeTopographyTimeDiagram: React.FC = () => {
           viewBox="0 0 800 460"
           className="w-full h-auto max-w-full block select-none"
           role="img"
-          aria-label="教學圖解 02：山岳氣象三大關鍵變數 —— 高度、時間、地形交織模型"
+          aria-label="教學圖解 02：山岳天氣三大關鍵變數 —— 高度、時間、地形交織模型"
         >
           <title>圖解 02：高度 × 時間 × 地形</title>
           <desc>
@@ -21,7 +21,7 @@ export const AltitudeTopographyTimeDiagram: React.FC = () => {
           {/* Top Banner */}
           <rect x="24" y="20" width="752" height="46" rx="8" fill="#020617" stroke="#1e293b" strokeWidth="1" />
           <text x="44" y="48" fill="#f8fafc" fontSize="15" fontWeight="700" letterSpacing="0.05em">
-            圖解 02｜山岳氣象三大變數 · 高度 (Altitude) × 時間 (Time) × 地形 (Topography)
+            圖解 02｜山岳天氣三大變數 · 高度 (Altitude) × 時間 (Time) × 地形 (Topography)
           </text>
 
           {/* Column 1: Altitude 高度 */}
@@ -106,7 +106,7 @@ export const AltitudeTopographyTimeDiagram: React.FC = () => {
           <g transform="translate(36, 370)">
             <rect width="728" height="66" rx="8" fill="#1e293b" stroke="#334155" />
             <text x="20" y="28" fill="#f8fafc" fontSize="13" fontWeight="700">
-              綜合格律結論：山區氣象絕非單一平面預報
+              綜合格律結論：山區天氣絕非單一平面預報
             </text>
             <text x="20" y="48" fill="#cbd5e1" fontSize="12">
               即便同一個行政區，「海拔高度」、「抵達鞍部的時刻」、與「身處迎風還是背風面」會形成截然不同的氣候現實。
@@ -115,7 +115,7 @@ export const AltitudeTopographyTimeDiagram: React.FC = () => {
         </svg>
       </div>
       <figcaption className="mt-3 text-center text-xs text-stone-400 font-medium">
-        圖 4-2：山岳氣象三大關鍵變數 —— 高度、時間、地形交織模型
+        圖 4-2：山岳天氣三大關鍵變數 —— 高度、時間、地形交織模型
       </figcaption>
     </figure>
   );
